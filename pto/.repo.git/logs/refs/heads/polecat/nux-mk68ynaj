@@ -1,0 +1,1 @@
+ec3847360d0576035cd613f1d4b62df882443ebd 130c4378d75948316c309224a611d2b53b9b3c71 Simon Duchastel <simon@duchastel.com> 1767925420 +0000	commit: Fix wasmJs localhost linking error by adding webpack 5 fallbacks

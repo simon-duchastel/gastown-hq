@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "rigs": {
+    "pto": {
+      "git_url": "https://github.com/simon-duchastel/am-i-taking-enough-pto.git",
+      "added_at": "2026-01-09T02:13:42.296653Z",
+      "beads": {
+        "repo": "",
+        "prefix": "pto"
+      }
+    }
+  }
+}

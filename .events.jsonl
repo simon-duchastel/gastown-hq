@@ -1,0 +1,10 @@
+{"ts":"2026-01-09T02:15:05Z","source":"gt","type":"session_start","actor":"mayor","payload":{"actor_pid":"mayor-26576","cwd":"/Users/simond/Documents/gastown-hq","role":"mayor","session_id":"mayor-26576"},"visibility":"feed"}
+{"ts":"2026-01-09T02:15:14Z","source":"gt","type":"session_start","actor":"mayor","payload":{"actor_pid":"mayor-27116","cwd":"/Users/simond/Documents/gastown-hq","role":"mayor","session_id":"mayor-27116"},"visibility":"feed"}
+{"ts":"2026-01-09T02:18:24Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"furiosa","rig":"pto"},"visibility":"feed"}
+{"ts":"2026-01-09T02:18:29Z","source":"gt","type":"session_start","actor":"pto/polecats/nux","payload":{"actor_pid":"pto/polecats/nux-33508","cwd":"/Users/simond/Documents/gastown-hq/pto/polecats/nux","role":"pto/polecats/nux","session_id":"pto/polecats/nux-33508"},"visibility":"feed"}
+{"ts":"2026-01-09T02:18:40Z","source":"gt","type":"spawn","actor":"gt","payload":{"polecat":"nux","rig":"pto"},"visibility":"feed"}
+{"ts":"2026-01-09T02:21:29Z","source":"gt","type":"session_start","actor":"mayor","payload":{"actor_pid":"mayor-38376","cwd":"/Users/simond/Documents/gastown-hq","role":"mayor","session_id":"mayor-38376"},"visibility":"feed"}
+{"ts":"2026-01-09T02:21:50Z","source":"gt","type":"session_start","actor":"mayor","payload":{"actor_pid":"mayor-39277","cwd":"/Users/simond/Documents/gastown-hq","role":"mayor","session_id":"mayor-39277"},"visibility":"feed"}
+{"ts":"2026-01-09T02:24:53Z","source":"gt","type":"done","actor":"pto/nux","payload":{"bead":"nux-mk68ynaj","branch":"polecat/nux-mk68ynaj"},"visibility":"feed"}
+{"ts":"2026-01-09T02:31:36Z","source":"gt","type":"session_start","actor":"mayor","payload":{"actor_pid":"mayor-45124","cwd":"/Users/simond/Documents/gastown-hq","role":"mayor","session_id":"mayor-45124"},"visibility":"feed"}
+{"ts":"2026-01-09T02:34:07Z","source":"gt","type":"session_start","actor":"/refinery","payload":{"actor_pid":"/refinery-48580","cwd":"/Users/simond/Documents/gastown-hq/pto/refinery/rig","role":"/refinery","session_id":"/refinery-48580","topic":"patrol"},"visibility":"feed"}

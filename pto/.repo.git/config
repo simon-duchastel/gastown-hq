@@ -1,0 +1,11 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = true
+	ignorecase = true
+	precomposeunicode = true
+[remote "origin"]
+	url = https://github.com/simon-duchastel/am-i-taking-enough-pto.git
+[branch "polecat/nux-mk68ynaj"]
+	remote = origin
+	merge = refs/heads/polecat/nux-mk68ynaj

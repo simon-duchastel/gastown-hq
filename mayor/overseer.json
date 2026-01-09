@@ -1,0 +1,8 @@
+{
+  "type": "overseer",
+  "version": 1,
+  "name": "Simon Duchastel",
+  "email": "simon@duchastel.com",
+  "username": "simon",
+  "source": "git-config"
+}

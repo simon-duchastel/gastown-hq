@@ -1,0 +1,13 @@
+Fix wasmJs localhost linking error by adding webpack 5 fallbacks
+
+Add webpack.config.d/resolve.config.js to configure fallbacks for Node.js
+core modules that are no longer polyfilled by default in webpack 5.
+
+This fixes the linking error that occurs when accessing localhost after
+running wasmJsBrowserDevelopmentRun.
+
+Also update .gitignore to exclude kotlin-js-store/ build artifacts.
+
+Fixes: pto-km5
+
+Co-Authored-By: Claude Sonnet 4.5 <noreply@anthropic.com>
